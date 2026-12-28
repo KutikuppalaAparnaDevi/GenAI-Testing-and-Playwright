@@ -13,8 +13,8 @@ print(tc.get("owner", "unassigned"))
 
 tc1 = {
     "id": "TC-LOGIN-03",
-    "mail": "harshita1@gmail.com",
-    "username": "Harshita",
+    "mail":    aparna@gmail.com",
+    "username": "Aparna",
     "password": "1234",
     "retype_password": "1234"
 }
